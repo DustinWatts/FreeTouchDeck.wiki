@@ -7,3 +7,5 @@
 ## [How to use the configurator](https://github.com/DustinWatts/FreeTouchDeck/wiki/3.-The-Configurator)
 
 ## [BLE and WiFi](https://github.com/DustinWatts/FreeTouchDeck/wiki/4.-BLE-and-WiFi)
+
+## [WiFi and Internet](https://github.com/DustinWatts/FreeTouchDeck/wiki/5.-WiFi-and-Internet)
