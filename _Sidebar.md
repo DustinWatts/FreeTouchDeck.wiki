@@ -8,6 +8,8 @@
 
 ## [Creating a logo](https://github.com/DustinWatts/FreeTouchDeck/wiki/6:-Creating-a-logo)
 
+## [Modify a Stream Deck image](https://github.com/DustinWatts/FreeTouchDeck/wiki/7:-Modify-Stream-Deck-Image)
+
 ## [BLE and WiFi](https://github.com/DustinWatts/FreeTouchDeck/wiki/4.-BLE-and-WiFi)
 
 ## [WiFi and Internet](https://github.com/DustinWatts/FreeTouchDeck/wiki/5.-WiFi-and-Internet)
