@@ -1,5 +1,7 @@
 ## [Welcome](https://github.com/DustinWatts/FreeTouchDeck/wiki)
 
+## [Install using the Web Installer (Recommended!)](https://github.com/DustinWatts/FreeTouchDeck/wiki/Install-Using-the-Web-Installer)
+
 ## [Manual Installation](https://github.com/DustinWatts/FreeTouchDeck/wiki/1.-Manual-Installation)
 
 ## [First Boot](https://github.com/DustinWatts/FreeTouchDeck/wiki/2.-First-Boot)
