@@ -16,6 +16,8 @@ Now your are given the option to install FreeTouchDeck. Click **"Install"** to b
 
 ![Web Installer Initial Page](https://install.freetouchdeck.com/images/wiki-images/webinstaller2.png)
 
+![Web Installer Initial Page](https://install.freetouchdeck.com/images/wiki-images/webinstaller5.png)
+
 Installation may take a while and sometimes seems to hang, but this is only the progress bar that is hanging. The installation is still going. After some time the installer is done and a message pops up that it is finished. 
 
 ![Web Installer Initial Page](https://install.freetouchdeck.com/images/wiki-images/webinstaller3.png)
