@@ -1,6 +1,6 @@
 ## [Welcome](https://github.com/DustinWatts/FreeTouchDeck/wiki)
 
-## [Installation](https://github.com/DustinWatts/FreeTouchDeck/wiki/1.-Installation)
+## [Manual Installation](https://github.com/DustinWatts/FreeTouchDeck/wiki/1.-Manual-Installation)
 
 ## [First Boot](https://github.com/DustinWatts/FreeTouchDeck/wiki/2.-First-Boot)
 
