@@ -2,7 +2,7 @@
 
 Installation using the web installer is the easiest and safest way of getting FreeTouchDeck up and running quick. There are no downloads, you don't have to set up the Arduino IDE, you do no have to download libraries and you do not need to change any config files.
 
-Go to [https://install.freetouchdeck.com/](https://install.freetouchdeck.com/) using Chrome, Edge, or Opera as a webbrowser. Once there you are greeted with the following page:
+Go to [https://dustinwatts.github.io/install-freetouchdeck/](https://dustinwatts.github.io/install-freetouchdeck/) using Chrome, Edge, or Opera as a webbrowser. Once there you are greeted with the following page:
 
 ![Web Installer Initial Page](https://install.freetouchdeck.com/images/wiki-images/webinstaller1.png)
 
